@@ -18,16 +18,16 @@ export default {
 
     <!-- Orari -->
      <div class="container">
-       <!-- <div class="titolo-orario">
+      <div class="titolo-orario">
             <hr>
-        <h1>Orario Natalizio</h1>
+       <h1>Chiusura Estiva </h1>
         <hr>
         </div>
        
         <div class="orari">
         <ul>
-            <li><span>Domenica 21 Dicembre: </span> 9:00 - 14:00</li>
-            <li><span>Lunedì 22 Dicembre: </span> 9:00 - 13:00 / 15:30 - 20:00</li>
+            <li><span>Da Venerdì 14 Agosto a Lunedì 31 Agosto </span> </li>
+            <!--<li><span>Lunedì 22 Dicembre: </span> 9:00 - 13:00 / 15:30 - 20:00</li>
             <li><span>Mercoledì 24 Dicembre: </span> 8:00 - 16:00 </li>
             <li><span>Giovedì 25 Dicembre: </span> CHIUSO </li>
             <li><span>Venerdì 26 Dicembre: </span> CHIUSO </li>
@@ -35,9 +35,9 @@ export default {
             <li><span>Lunedì 29 Dicembre: </span> 9:00 - 13:00 / 15:30 - 20:00</li>
             <li><span>Mercoledì 31 Dicembre: </span> 8:00 - 15:30 </li>
             <li><span>Giovedì 1 Gennaio: </span> CHIUSO </li>
-            <li><span>Martedì 6 Gennaio: </span> CHIUSO </li>
+            <li><span>Martedì 6 Gennaio: </span> CHIUSO </li>-->
         </ul>
-    </div> -->
+    </div> 
         <div class="titolo-orario">
             <hr>
         <h1>Orari</h1>
