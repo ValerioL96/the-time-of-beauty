@@ -27,6 +27,7 @@ export default {
         <div class="orari">
         <ul>
            <!-- <li><span>Da Venerdì 14 Agosto a Lunedì 31 Agosto </span> </li>-->
+            <li><span>Domenica 20 Dicembre: </span> 9:00 - 13:00</li>
             <li><span>Lunedì 21 Dicembre: </span> 9:00 - 13:00 / 16:00 - 20:00</li>
             <li><span>Giovedì 24 Dicembre: </span> 8:00 - 15:30 </li>
             <li><span>Venerdì 25 Dicembre: </span> CHIUSO </li>
