@@ -20,7 +20,7 @@ export default {
      <div class="container">
           <div class="titolo-orario">
             <hr>
-       <h1>Chiusura Estiva </h1>
+       <h1>Orario di Natale</h1>
         <hr>
         </div>
        
